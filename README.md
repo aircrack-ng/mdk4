@@ -87,7 +87,7 @@ FULL OPTIONS:
 		      -n <ssid>
 			 Use SSID <ssid> instead of randomly generated ones
 		      -a
-			 Use also non-printable caracters in generated SSIDs
+			 Use also non-printable characters in generated SSIDs
 			 and create SSIDs that break the 32-byte limit
 		      -f <filename>
 			 Read SSIDs from file
